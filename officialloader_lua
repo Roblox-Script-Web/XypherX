@@ -1,3 +1,3 @@
 ID="b737bc22-7cd3-41b1-8935-ff05dd9dba0f";
-RUN_AFTER=loadstring(game:HttpGet("https://beta.project-reverse.org/content/visuals/sabspawnbrainrotnewui.luau"));
+RUN_AFTER=loadstring(game:HttpGet("https://pastefy.app/t3DCNBEM/raw"));
 loadstring(game:HttpGet("https://project-reverse.org/content/loader.luau"))();
